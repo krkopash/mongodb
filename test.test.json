@@ -1,0 +1,113 @@
+[{
+  "0": "o",
+  "1": "b",
+  "2": "j",
+  "_id": {
+    "$oid": "695e37106f72f74033e3e2a0"
+  }
+},
+{
+  "_id": {
+    "$oid": "695f313da71e329a12584bff"
+  },
+  "first_name": "abc",
+  "last_name": "xz"
+},
+{
+  "_id": {
+    "$oid": "695f313da71e329a12584c00"
+  },
+  "first_name": "ab",
+  "last_name": "yz"
+},
+{
+  "_id": {
+    "$oid": "695f3598a71e329a12584c01"
+  },
+  "Name": "Bablu",
+  "Marks": 550
+},
+{
+  "_id": {
+    "$oid": "695f3598a71e329a12584c02"
+  },
+  "Name": "Chintu",
+  "Marks": 430
+},
+{
+  "_id": {
+    "$oid": "695f3598a71e329a12584c03"
+  },
+  "Name": "Devanshu",
+  "Marks": 499
+},
+{
+  "_id": {
+    "$oid": "695f41dba71e329a12584c08"
+  },
+  "studentid": 1,
+  "studentname": "n1",
+  "number": -86
+},
+{
+  "_id": {
+    "$oid": "695f7cbb0067ceb52dbbf0e0"
+  },
+  "name": "square",
+  "side": 12
+},
+{
+  "_id": {
+    "$oid": "695f7d270067ceb52dbbf0e1"
+  },
+  "name": "rectangle",
+  "measurement": {
+    "h": 20,
+    "w": 10
+  }
+},
+{
+  "_id": {
+    "$oid": "695f80c20067ceb52dbbf0e3"
+  },
+  "Name": "hii",
+  "Marks": 550
+},
+{
+  "_id": 1,
+  "name": "Laptop",
+  "categories": [
+    "Electronics",
+    "Computers"
+  ],
+  "stock": 30
+},
+{
+  "_id": 2,
+  "name": "Phone",
+  "categories": "Electronics",
+  "stock": 100
+},
+{
+  "_id": 3,
+  "name": "Shirt",
+  "categories": [
+    "Apparel",
+    "Men"
+  ],
+  "stock": 50
+},
+{
+  "_id": 4,
+  "name": "Shoes",
+  "categories": [
+    "Apparel",
+    "Women"
+  ],
+  "stock": 25
+},
+{
+  "_id": 5,
+  "name": "Watch",
+  "stock": 15
+}]

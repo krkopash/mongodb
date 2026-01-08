@@ -1,0 +1,38 @@
+[{
+  "_id": 1,
+  "name": "Laptop",
+  "categories": [
+    "Electronics",
+    "Computers"
+  ],
+  "stock": 30
+},
+{
+  "_id": 2,
+  "name": "Phone",
+  "categories": "Electronics",
+  "stock": 100
+},
+{
+  "_id": 3,
+  "name": "Shirt",
+  "categories": [
+    "Apparel",
+    "Men"
+  ],
+  "stock": 50
+},
+{
+  "_id": 4,
+  "name": "Shoes",
+  "categories": [
+    "Apparel",
+    "Women"
+  ],
+  "stock": 25
+},
+{
+  "_id": 5,
+  "name": "Watch",
+  "stock": 15
+}]
